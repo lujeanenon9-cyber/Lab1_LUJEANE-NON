@@ -1,0 +1,50 @@
+/* ImageRatingComponent.css */
+.content-rating {
+  display: flex;              /* make it flex container */
+  flex-direction: column;     /* stack items vertically */
+  align-items: center;        /* center horizontally */
+  justify-content: center;    /* center vertically (if parent allows) */
+  max-width: 400px;
+  margin: 0 auto;             /* center the whole block in page */
+  text-align: justify;
+  margin-bottom: 20px;
+  padding-left: 0;            /* remove the huge 400px padding */
+}
+
+.image {
+  max-width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.rating-buttons {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;    /* center buttons horizontally */
+                
+}
+
+
+.like-button,
+.dislike-button {
+  padding: 10px 20px;
+  margin: 0 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: #3498db;
+  color: #fff;
+  transition: background-color 0.3s;
+}
+
+.like-button:hover,
+.dislike-button:hover {
+  background-color: #2980b9;
+}
+
+#reactInfo {
+  max-width: 400px;
+  text-align: justify;
+}
